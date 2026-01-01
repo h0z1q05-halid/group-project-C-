@@ -1,0 +1,6 @@
+Item: football | Total: 100 | Broken: 4 | Lost: 6 | Unit Price: RM5.90 | Total Value: RM590.00 | Broken Value: RM23.60 | Lost Value: RM35.40
+Item: Football | Total: 10 | Broken: 2 | Lost: 3 | Unit Price: RM5.90 | Total Value: RM59.00 | Broken Value: RM11.80 | Lost Value: RM17.70
+Item: pingpong | Total: 10 | Broken: 2 | Lost: 3 | Unit Price: RM10.00 | Total Value: RM100.00 | Broken Value: RM20.00 | Lost Value: RM30.00
+Item: tennis | Total: 100 | Broken: 10 | Lost: 10 | Unit Price: RM99.90 | Total Value: RM9990.00 | Broken Value: RM999.00 | Lost Value: RM999.00
+Item: Tennis | Total: 100 | Broken: 10 | Lost: 10 | Unit Price: RM99.00 | Total Value: RM9900.00 | Broken Value: RM990.00 | Lost Value: RM990.00
+Item: Football | Total: 100 | Broken: 20 | Lost: 10 | Unit Price: RM6.90 | Total Value: RM690.00 | Broken Value: RM138.00 | Lost Value: RM69.00
